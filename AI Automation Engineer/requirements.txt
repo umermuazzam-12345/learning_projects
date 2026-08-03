@@ -1,0 +1,61 @@
+# ============================================
+# AI Automation Engineer - All Dependencies
+# ============================================
+# Install: pip install -r requirements.txt
+# ============================================
+
+# --- Module 1: Python Foundations ---
+requests==2.31.0
+aiohttp==3.9.1
+
+# --- Module 2: AI APIs & LLMs ---
+openai==1.12.0
+anthropic==0.18.1
+python-dotenv==1.0.1
+
+# --- Module 3: LangChain ---
+langchain==0.1.9
+langchain-openai==0.0.6
+langchain-community==0.0.24
+langchain-anthropic==0.1.1
+chromadb==0.4.22
+faiss-cpu==1.7.4
+tiktoken==0.6.0
+pypdf==4.0.1
+unstructured==0.12.4
+
+# --- Module 4: Web Scraping & Data ---
+beautifulsoup4==4.12.3
+selenium==4.17.2
+pandas==2.2.0
+matplotlib==3.8.3
+openpyxl==3.1.2
+lxml==5.1.0
+
+# --- Module 5: Automation Workflows ---
+fastapi==0.109.2
+uvicorn==0.27.1
+pydantic==2.6.1
+schedule==1.2.1
+watchdog==4.0.0
+
+# --- Module 6: AI Agents ---
+crewai==0.11.0
+langchain-experimental==0.0.50
+
+# --- Module 7: Deployment ---
+docker==7.0.0
+boto3==1.34.34
+
+# --- Module 8: Advanced Topics ---
+pinecone-client==3.0.2
+weaviate-client==4.4.1
+
+# --- Database ---
+sqlalchemy==2.0.27
+pymongo==4.6.1
+
+# --- Utilities ---
+tqdm==4.66.2
+rich==13.7.0
+pyyaml==6.0.1
